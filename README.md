@@ -2,47 +2,12 @@
 <h3 align="center">AI Engineer · Full-Stack Developer</h3>
 
 <p align="center">
-  <em>Building LLM agents, ML pipelines and backend services that people actually use.</em>
+  <em>LLM agents · ML pipelines · backend services · full-stack web apps</em>
 </p>
 
 <p align="center">
   <a href="https://t.me/tmrszh"><img src="https://img.shields.io/badge/Telegram-tmrszh-1c1c1c?style=flat-square&logo=telegram&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/tomiris-zhussupova"><img src="https://img.shields.io/badge/LinkedIn-Tomiris%20Zhussupova-1c1c1c?style=flat-square&logo=linkedin&logoColor=white" /></a>
-</p>
-
-<br>
-
-<table align="center">
-<tr>
-<td valign="top" width="50%">
-
-### Now
-
-**AI Engineer** at the Agency for Financial Monitoring of Kazakhstan (dual education): tools for an internal multi-agent AI platform, speech-to-text for long recordings, automated document generation.
-
-**Co-founder** of FoodSave, a Telegram Mini App that rescues surplus food: 40+ partner businesses, 1.73 tonnes of food saved.
-
-</td>
-<td valign="top" width="50%">
-
-### Background
-
-BSc Computer Science at Astana IT University, academic mobility at Beijing Institute of Technology.
-
-Teaching programming to teenagers at CapEducation. Former Vice President of TEDx AITU.
-
-</td>
-</tr>
-</table>
-
-<br>
-
-<h3 align="center">Highlights</h3>
-
-<p align="center">
-  🏆 1st place at Startup Academy among 20+ teams<br>
-  💰 10,000,000 KZT NU Social Startup grant for FoodSave<br>
-  🥈 2nd place at Pizza Pitch (Astana Hub &amp; Alem AI) as lead speaker
 </p>
 
 <br>
@@ -106,7 +71,7 @@ Teaching programming to teenagers at CapEducation. Former Vice President of TEDx
 <br>
 Telegram Mini App connecting surplus food from local businesses with people in need. 40+ partners, 1.73 tonnes of food saved, 14,400+ channel subscribers.
 <br>
-<sub>Backend · Telegram Mini App · co-founder</sub>
+<sub>Backend · Telegram Mini App</sub>
 
 </td>
 <td valign="top" width="50%">
@@ -158,5 +123,5 @@ Authentication service with secure session handling and password hashing.
 <br>
 
 <p align="center">
-  <sub>Open to new projects and collaboration · Astana, Kazakhstan</sub>
+  <sub>Open to new projects and collaboration.</sub>
 </p>
